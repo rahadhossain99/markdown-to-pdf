@@ -1,0 +1,18 @@
+{
+  "name": "DocPrint Pro - Markdown to PDF",
+  "short_name": "DocPrint Pro",
+  "description": "প্রফেশনাল মার্কডাউন টু PDF ও ইমেজ কনভার্টার",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1e3a8a",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
